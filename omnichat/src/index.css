@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+/* Add your custom brand colors for Tailwind v4 */
+@theme {
+  --color-brand-cream: #F3F4F5;
+  --color-brand-orange: #FF9408;
+  --color-brand-red: #95122C;
+  
+  /* Custom glow effect */
+  --shadow-neon-glow: 0 0 20px rgba(255, 148, 8, 0.4), 0 0 40px rgba(149, 18, 44, 0.2);
+}
+
+body {
+  margin: 0;
+  background: black;
+  color: white;
+  overflow-x: hidden;
+}
